@@ -1,0 +1,131 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "job-tracker/pipeline.schema.json",
+  "title": "Pipeline file",
+  "description": "data/pipeline.json — jobs the agent found for review in the Pipeline tab.",
+  "type": "object",
+  "required": [
+    "jobs"
+  ],
+  "properties": {
+    "updatedAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "jobs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "company",
+          "title",
+          "url",
+          "description",
+          "relevance",
+          "salary",
+          "rto"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "Stable unique id, e.g. company-slug + role-slug. Used to de-duplicate."
+          },
+          "company": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri",
+            "description": "Link to the original job posting."
+          },
+          "description": {
+            "type": "string",
+            "description": "Plain-text summary of the posting. The card shows the first 2 lines."
+          },
+          "relevance": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 100,
+            "description": "Match score. The Pipeline is sorted by this, highest first."
+          },
+          "salary": {
+            "type": "string",
+            "description": "Display string, e.g. \"$185k – $220k\". Use \"—\" if unknown."
+          },
+          "rto": {
+            "type": "string",
+            "enum": [
+              "Remote",
+              "Hybrid",
+              "On-site"
+            ]
+          },
+          "keywords": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "maxLength": 24
+            },
+            "maxItems": 3,
+            "description": "Up to 3 short reasons this is a good match."
+          },
+          "source": {
+            "type": "string",
+            "description": "Which agent or site found it (optional)."
+          },
+          "fetchedAt": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "fit": {
+            "type": "object",
+            "description": "How the job's requirements compare with profile/experience.md (see agent/job-search/analyze.md).",
+            "properties": {
+              "matched": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "maxItems": 6
+              },
+              "partial": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "maxItems": 6
+              },
+              "gaps": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "maxItems": 6
+              },
+              "summary": {
+                "type": "string",
+                "description": "1–2 sentences on why this job fits, grounded in profile/experience.md. Required for Staff/Lead roles."
+              }
+            }
+          },
+          "flags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Things the person should know before applying, e.g. 'On-site, 62 mi from home', 'Base pay not listed', 'Sponsorship unconfirmed', 'Posting closed'."
+          },
+          "closed": {
+            "type": "boolean",
+            "description": "True when the posting no longer accepts applications."
+          }
+        },
+        "additionalProperties": true
+      }
+    }
+  }
+}

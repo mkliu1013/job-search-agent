@@ -1,0 +1,65 @@
+{
+  "_comment": "Copy to profile/preferences.json (git-ignored). Tells the agent what to search for, what to skip and what to flag.",
+  "titles": [
+    "Senior Product Designer",
+    "Product Designer"
+  ],
+  "seniority": [
+    "Senior",
+    "Staff"
+  ],
+  "seniorityRules": {
+    "Staff": "Include only when my experience meets a meaningful share of the must-haves; explain why it's a fit."
+  },
+  "focusAreas": [],
+  "home": {
+    "city": "Your City, ST",
+    "lat": 0,
+    "lng": 0
+  },
+  "locations": [
+    "San Francisco Bay Area",
+    "Remote (US)"
+  ],
+  "workSetup": [
+    "Remote",
+    "Hybrid",
+    "On-site"
+  ],
+  "workSetupRules": {
+    "onSiteOrHybridCounties": [
+      "Santa Clara",
+      "San Mateo",
+      "San Francisco",
+      "Alameda"
+    ],
+    "onSiteOrHybridState": "CA",
+    "flagIfOnSiteOrHybridMilesOver": 50,
+    "distanceMethod": "straight-line from home",
+    "note": "On-site and hybrid are treated the same. Offices outside these counties: skip. Inside but farther than the limit: keep and flag."
+  },
+  "salaryFloor": {
+    "amount": 150000,
+    "currency": "USD",
+    "period": "year",
+    "basis": "base",
+    "note": "Base pay only — exclude bonus, equity, RSUs, commission."
+  },
+  "industries": {
+    "prefer": [],
+    "avoid": []
+  },
+  "companies": {
+    "prefer": [],
+    "avoid": []
+  },
+  "mustHave": [],
+  "dealBreakers": [],
+  "sources": [
+    "Indeed",
+    "company career pages"
+  ],
+  "maxNewJobsPerDay": 15,
+  "applyMode": "fill-and-review",
+  "applyModeNote": "fill-and-review: fill the form and stop before Submit; I review and submit. materials-only: prepare resume and answers, don't open forms."
+}

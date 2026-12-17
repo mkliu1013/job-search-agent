@@ -1,0 +1,135 @@
+{
+  "applications": [
+    {
+      "id": "example-meridian-design-systems",
+      "company": "Meridian",
+      "title": "Senior Product Designer, Design Systems",
+      "url": "https://example.com/jobs/meridian-design-systems",
+      "submittedAt": "2026-11-03",
+      "status": "Offer",
+      "note": "Offer call Dec 8. Decision by Dec 19.",
+      "history": [
+        {
+          "status": "Submitted",
+          "date": "2026-11-03"
+        },
+        {
+          "status": "Interviewing",
+          "date": "2026-11-10"
+        },
+        {
+          "status": "Offer",
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "example-brightpath-onboarding",
+      "company": "Brightpath",
+      "title": "Product Designer, Onboarding",
+      "url": "https://example.com/jobs/brightpath-onboarding",
+      "submittedAt": "2026-11-12",
+      "status": "Interviewing",
+      "note": "Portfolio review Dec 18, 1pm.",
+      "history": [
+        {
+          "status": "Submitted",
+          "date": "2026-11-12"
+        },
+        {
+          "status": "Interviewing",
+          "date": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "id": "example-quillwork-editor",
+      "company": "Quillwork",
+      "title": "Senior Product Designer, Editor",
+      "url": "https://example.com/jobs/quillwork-editor",
+      "submittedAt": "2026-11-20",
+      "status": "Interviewing",
+      "history": [
+        {
+          "status": "Submitted",
+          "date": "2026-11-20"
+        },
+        {
+          "status": "Interviewing",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "example-harborpay-checkout",
+      "company": "Harbor Pay",
+      "title": "Senior Product Designer, Checkout",
+      "url": "https://example.com/jobs/harborpay-checkout",
+      "submittedAt": "2026-11-25",
+      "status": "Submitted",
+      "note": "Referred by a former teammate.",
+      "history": [
+        {
+          "status": "Submitted",
+          "date": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "id": "example-verdant-mobile",
+      "company": "Verdant",
+      "title": "Product Designer, Mobile",
+      "url": "https://example.com/jobs/verdant-mobile",
+      "submittedAt": "2026-12-01",
+      "status": "Submitted",
+      "history": [
+        {
+          "status": "Submitted",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "example-atlasly-growth",
+      "company": "Atlasly",
+      "title": "Senior Product Designer, Growth",
+      "url": "https://example.com/jobs/atlasly-growth",
+      "submittedAt": "2026-10-28",
+      "status": "Rejected",
+      "note": "Asked for feedback: wanted more B2B depth.",
+      "history": [
+        {
+          "status": "Submitted",
+          "date": "2026-10-28"
+        },
+        {
+          "status": "Rejected",
+          "date": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "example-kitepoint-platform",
+      "company": "Kitepoint",
+      "title": "Staff Product Designer, Platform",
+      "url": "https://example.com/jobs/kitepoint-platform",
+      "submittedAt": "2026-10-15",
+      "status": "Withdrawn",
+      "note": "Role moved to fully on-site.",
+      "history": [
+        {
+          "status": "Submitted",
+          "date": "2026-10-15"
+        },
+        {
+          "status": "Interviewing",
+          "date": "2026-10-22"
+        },
+        {
+          "status": "Withdrawn",
+          "date": "2026-11-05"
+        }
+      ]
+    }
+  ]
+}

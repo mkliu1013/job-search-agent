@@ -1,0 +1,44 @@
+{
+  "_comment": "Copy to profile/answers.json (git-ignored). Standard answers the agent uses to pre-fill applications. Leave anything blank to be asked each time. You always review and submit yourself.",
+  "contact": {
+    "firstName": "",
+    "lastName": "",
+    "preferredName": "",
+    "email": "",
+    "phone": "",
+    "city": "",
+    "state": "",
+    "country": ""
+  },
+  "links": {
+    "portfolio": "",
+    "linkedin": "",
+    "github": "",
+    "other": ""
+  },
+  "work": {
+    "authorizedToWork": "",
+    "requiresSponsorship": "",
+    "visaType": "",
+    "willingToRelocate": "",
+    "earliestStartDate": "",
+    "noticePeriod": "",
+    "currentTitle": "",
+    "currentCompany": "",
+    "yearsOfExperience": ""
+  },
+  "compensation": {
+    "desired": "",
+    "shareOnlyIfRequired": true
+  },
+  "voluntaryDisclosures": {
+    "_comment": "Optional self-identification questions. Default is to decline; change only if you want these filled.",
+    "gender": "Decline to answer",
+    "raceEthnicity": "Decline to answer",
+    "veteranStatus": "Decline to answer",
+    "disability": "Decline to answer"
+  },
+  "resume": {
+    "masterFile": "profile/resume.pdf"
+  }
+}

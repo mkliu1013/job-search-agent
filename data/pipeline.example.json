@@ -1,0 +1,160 @@
+{
+  "updatedAt": "2026-01-01T00:00:00Z",
+  "jobs": [
+    {
+      "id": "northwind-platform",
+      "company": "Northwind Labs",
+      "title": "Senior Product Designer, Platform",
+      "url": "https://example.com/jobs/northwind-platform",
+      "description": "Own the end-to-end experience for Northwind's workflow platform. Partner with PMs and engineers to define new products from zero to one, evolve the design system, and set the bar for craft across a team of six designers.",
+      "relevance": 94,
+      "salary": "$185k – $220k",
+      "rto": "Hybrid",
+      "keywords": [
+        "Design systems",
+        "B2B SaaS",
+        "0→1"
+      ],
+      "source": "example",
+      "fit": {
+        "summary": "Your design-system work and 0→1 platform launches line up with this role's focus on evolving a shared platform for many teams.",
+        "matched": [
+          "Design systems at scale",
+          "0→1 product launches",
+          "Partnering with PM and engineering"
+        ],
+        "partial": [
+          "Leading other designers"
+        ],
+        "gaps": [
+          "Workflow automation domain"
+        ]
+      }
+    },
+    {
+      "id": "lumen-patient",
+      "company": "Lumen Health",
+      "title": "Product Designer II, Patient Experience",
+      "url": "https://example.com/jobs/lumen-patient",
+      "description": "Design the mobile journey patients use to book visits, message care teams and manage prescriptions. Lead research with patients and clinicians, and ship accessible flows used by over a million people.",
+      "relevance": 88,
+      "salary": "$150k – $175k",
+      "rto": "Remote",
+      "keywords": [
+        "Healthcare",
+        "Mobile",
+        "User research"
+      ],
+      "source": "example",
+      "fit": {
+        "summary": "Your research-led mobile redesigns and accessible multi-step flows fit this patient-experience role; healthcare would be a new domain.",
+        "matched": [
+          "Mobile product design",
+          "Research with end users",
+          "Accessible multi-step flows"
+        ],
+        "partial": [],
+        "gaps": [
+          "Healthcare domain"
+        ]
+      },
+      "flags": [
+        "Sponsorship unconfirmed"
+      ]
+    },
+    {
+      "id": "orbitly-staff",
+      "company": "Orbitly",
+      "title": "Staff Product Designer, AI",
+      "url": "https://example.com/jobs/orbitly-staff",
+      "description": "Define how people work alongside AI agents in Orbitly's planning tool. Set product direction with leadership, mentor senior designers, and turn ambiguous model capabilities into clear, trustworthy interfaces.",
+      "relevance": 81,
+      "salary": "$210k – $250k",
+      "rto": "On-site",
+      "keywords": [
+        "AI products",
+        "Leadership",
+        "Data viz"
+      ],
+      "source": "example",
+      "fit": {
+        "summary": "Staff scope is a stretch, but your AI prototyping and roadmap-shaping work are credible evidence; the main gap is setting direction for a team of senior designers.",
+        "matched": [
+          "AI product prototyping",
+          "Shaping product direction"
+        ],
+        "partial": [
+          "Mentoring designers"
+        ],
+        "gaps": [
+          "Leading a senior design team",
+          "Data visualization depth"
+        ]
+      },
+      "flags": [
+        "On-site, ~62 mi from home"
+      ]
+    },
+    {
+      "id": "cascade-dashboards",
+      "company": "Cascade Analytics",
+      "title": "Senior UX Designer, Dashboards",
+      "url": "https://example.com/jobs/cascade-dashboards",
+      "description": "Redesign how analysts build and share dashboards. You'll prototype in code and Figma, test with customers weekly, and simplify dense data views without losing the depth power users rely on.",
+      "relevance": 76,
+      "salary": "$170k – $195k",
+      "rto": "Remote",
+      "keywords": [
+        "Data viz",
+        "Prototyping"
+      ],
+      "source": "example",
+      "fit": {
+        "summary": "Your dashboard and analytics product work maps to this role's focus on simplifying dense data views.",
+        "matched": [
+          "Data and analytics products",
+          "Prototyping in code and Figma"
+        ],
+        "partial": [
+          "Weekly customer testing cadence"
+        ],
+        "gaps": []
+      },
+      "flags": [
+        "Base pay not listed"
+      ]
+    },
+    {
+      "id": "fernway-growth",
+      "company": "Fernway",
+      "title": "Product Designer, Growth",
+      "url": "https://example.com/jobs/fernway-growth",
+      "description": "Shape the first-run experience for Fernway's budgeting app. You'll run experiments across onboarding and activation, work closely with a growth PM and data scientist, and turn findings into shipped improvements every sprint.",
+      "relevance": 69,
+      "salary": "$140k – $160k",
+      "rto": "Hybrid",
+      "keywords": [
+        "Experimentation",
+        "Onboarding",
+        "Mobile"
+      ],
+      "source": "example"
+    },
+    {
+      "id": "tessellate-ds",
+      "company": "Tessellate",
+      "title": "Lead Designer, Design Systems",
+      "url": "https://example.com/jobs/tessellate-ds",
+      "description": "Build and scale Tessellate's component library across web and native. Define tokens, document patterns, and partner with front-end engineering to keep design and code in sync.",
+      "relevance": 62,
+      "salary": "$190k – $215k",
+      "rto": "On-site",
+      "keywords": [
+        "Design systems",
+        "Tokens",
+        "Figma"
+      ],
+      "source": "example"
+    }
+  ]
+}

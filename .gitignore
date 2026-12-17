@@ -1,0 +1,38 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ── Personal job search data: never committed ──────────────────────
+# Your pipeline, applications and dismissed jobs. Examples are kept.
+data/*
+!data/README.md
+!data/*.example.json
+
+# Your profile, standard answers and resumes. Templates are kept.
+profile/*
+!profile/README.md
+!profile/*.example.*
+
+# Local assistant settings and installed copies of agent/ (see SETUP.md)
+.claude/
