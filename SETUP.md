@@ -35,12 +35,7 @@ npm run dev
 
 Open **http://localhost:5173**. Keep the terminal running while you use it; that's what saves your changes. Press `Ctrl + C` to stop.
 
-Want to look around first? Load the sample data:
-
-```bash
-cp data/pipeline.example.json data/pipeline.json
-cp data/applications.example.json data/applications.json
-```
+Want to look around first? Open **http://localhost:5173/?demo** to see both tabs with sample data. Click around freely; nothing is saved, and your own files aren't touched. Look for the "Sample data" badge to know which mode you're in.
 
 ## 4. Connect your AI assistant
 
